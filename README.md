@@ -101,7 +101,7 @@ This project was inspired by a [TikTok n8n workflow by @yusefbuilds](https://git
 
 | | Original (n8n) | My version (Apps Script) |
 |---|---|---|
-| **Hosting** | Needs an always-on n8n server | Runs on Google's 
+| **Hosting** | Needs an always-on n8n server | Runs on Google's servers for free |
 | **Inbox** | Gmail, read through n8n | Outlook/Hotmail read directly through the Microsoft Graph API |
 | **Matching rows** | Matches on company only, so two roles at one company overwrite each other | Company **and** role, with name normalisation |
 | **Time zones** | Prompt hard-codes "UTC+1 (London)", an hour out in winter | Real `Europe/London` time zone, clock-change safe |
