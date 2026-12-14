@@ -45,7 +45,7 @@ I apply to a lot of roles, and keeping track of who replied, who rejected me and
 1. **Listen and update (every 10 minutes):** new mail in the Outlook/Hotmail inbox is pulled from Graph's `/me/messages` endpoint. Each new email is de-duplicated, sent to **GPT-5.4 mini**, and returned as strict JSON (company, role, location, status, deadline, confidence). The script then **validates** that answer before anything touches the sheet.
 2. **Notify (instant):** every row the script creates or changes is posted to a Discord channel, with a link that opens the email in Outlook.
 3. **Remind (daily at 10:00):** rows that still need action get a reminder **7, 4 and 1 days** before the deadline and on the day itself, and never twice for the same threshold.
-4. **Safety nets (always on):** failures alert me, a stuck email gets quarantined after 3 tries instead of blocking the queue, Discord alerts that get rate-limited are queued and re-sent, and if Microsoft ever revokes the sign-in I get a "reconnect" alert.
+4. **Safety nets (always on):** failures alert me, a stuck email gets quarantined after 3 tries instead of blocking the queue, Discord alerts that get rate-limited are queued and re-sent, and if Microsoft ever revokes the sign-in I get a 
 
 ## Environments and Technologies Used
 
