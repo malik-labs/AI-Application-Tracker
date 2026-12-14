@@ -21,7 +21,8 @@
 <a href="#setup-guide">Setup guide</a> ·
 <a href="#how-the-microsoft-graph-connection-works">Microsoft Graph</a> ·
 <a href="#security-and-privacy">Security</a> ·
-<a href="
+<a href="#what-i-learned">What I learned</a>
+</p>
 
 I apply to a lot of roles, and keeping track of who replied, who rejected me and which assessment was due when was turning into a mess. So I built a system that does it for me. Every job email that lands in my Hotmail applications inbox is read directly through the **Microsoft Graph API**, understood by an AI model and turned into a structured row in a Google Sheet. Every change is posted to Discord, and I get reminders before every deadline. It runs entirely in the cloud on Google Apps Script, signed in to my mailbox once with **OAuth 2.0** through a free **Microsoft Entra ID** app registration, so there's no server to host and it works with my PC switched off.
 
