@@ -202,7 +202,7 @@ If the portal later says *"user account does not exist in tenant"*, the sign-up 
 <img src="images/setup/04a-app-registrations.png" alt="Azure portal: search bar, then App registrations page with the New registration button"/>
 </p>
 
-In portal.azure.com, type **App  into the search bar **(1)** and open it, then click **New registration (2)**.
+In portal.azure.com, type **App registrations** into the search bar **(1)** and open it, then click **New registration (2)**.
 
 <p align="center">
 <img src="images/setup/04b-register-app.png" alt="Register an application form: name, supported account types and the Register button"/>
